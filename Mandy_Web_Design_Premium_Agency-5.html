@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mandy Web Design | Websites for Local Businesses</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      color: #1f2937;
+      background: #ffffff;
+      line-height: 1.6;
+    }
+    a { color: inherit; }
+    .topbar {
+      background: #0f172a;
+      color: white;
+      padding: 16px 22px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    .brand { font-weight: 800; font-size: 20px; }
+    .nav a {
+      margin-left: 18px;
+      text-decoration: none;
+      font-size: 14px;
+      opacity: .9;
+    }
+    .hero {
+      background: linear-gradient(135deg, #0f172a, #1d4ed8);
+      color: white;
+      padding: 95px 22px;
+      text-align: center;
+    }
+    .hero h1 {
+      font-size: 48px;
+      margin: 0 0 14px;
+      line-height: 1.1;
+    }
+    .hero p {
+      max-width: 760px;
+      margin: 0 auto 28px;
+      font-size: 20px;
+    }
+    .button {
+      display: inline-block;
+      background: #facc15;
+      color: #111827;
+      padding: 14px 24px;
+      border-radius: 999px;
+      text-decoration: none;
+      font-weight: 800;
+      margin: 6px;
+    }
+    .button.secondary {
+      background: white;
+      color: #1d4ed8;
+    }
+    section {
+      max-width: 1150px;
+      margin: auto;
+      padding: 64px 22px;
+    }
+    .section-title {
+      text-align: center;
+      font-size: 34px;
+      margin-bottom: 12px;
+    }
+    .section-subtitle {
+      text-align: center;
+      max-width: 740px;
+      margin: 0 auto 36px;
+      color: #4b5563;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      gap: 22px;
+    }
+    .card {
+      background: white;
+      border: 1px solid #e5e7eb;
+      border-radius: 18px;
+      padding: 26px;
+      box-shadow: 0 10px 25px rgba(15, 23, 42, .08);
+    }
+    .card h3 { margin-top: 0; color: #111827; }
+    .demo-card {
+      overflow: hidden;
+      padding: 0;
+    }
+    .demo-preview {
+      padding: 28px;
+      min-height: 190px;
+      color: white;
+    }
+    .restaurant { background: linear-gradient(135deg, #7c2d12, #ea580c); }
+    .contractor { background: linear-gradient(135deg, #0f172a, #0284c7); }
+    .auto { background: linear-gradient(135deg, #111827, #dc2626); }
+    .salon { background: linear-gradient(135deg, #831843, #db2777); }
+    .demo-body { padding: 24px; }
+    .badge {
+      display: inline-block;
+      background: rgba(255,255,255,.18);
+      padding: 6px 10px;
+      border-radius: 999px;
+      font-size: 13px;
+      margin-bottom: 12px;
+      font-weight: 700;
+    }
+    .highlight {
+      background: #f8fafc;
+      border-top: 1px solid #e5e7eb;
+      border-bottom: 1px solid #e5e7eb;
+      max-width: none;
+    }
+    .highlight-inner {
+      max-width: 1150px;
+      margin: auto;
+      padding: 64px 22px;
+    }
+    .price {
+      font-size: 34px;
+      font-weight: 900;
+      color: #1d4ed8;
+      margin: 10px 0;
+    }
+    ul { padding-left: 20px; }
+    .cta {
+      background: #0f172a;
+      color: white;
+      text-align: center;
+      max-width: none;
+      padding: 70px 22px;
+    }
+    .cta p {
+      max-width: 700px;
+      margin: 0 auto 24px;
+      font-size: 18px;
+    }
+    .contact-box {
+      max-width: 720px;
+      margin: auto;
+      background: white;
+      border-radius: 18px;
+      padding: 30px;
+      border: 1px solid #e5e7eb;
+      box-shadow: 0 10px 25px rgba(15, 23, 42, .08);
+    }
+    .contact-row {
+      padding: 12px 0;
+      border-bottom: 1px solid #e5e7eb;
+    }
+    .contact-row:last-child { border-bottom: 0; }
+    footer {
+      background: #020617;
+      color: white;
+      text-align: center;
+      padding: 24px;
+      font-size: 14px;
+    }
+    @media (max-width: 700px) {
+      .topbar { display: block; text-align: center; }
+      .nav { margin-top: 10px; }
+      .nav a { display: inline-block; margin: 6px; }
+      .hero h1 { font-size: 36px; }
+      .hero p { font-size: 18px; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="topbar">
+    <div class="brand">Mandy Web Design</div>
+    <div class="nav">
+      <a href="#services">Services</a>
+      <a href="#portfolio">Demos</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+
+  <header class="hero">
+    <h1>Professional Websites for Mom-and-Pop Shops</h1>
+    <p>I help local and remote businesses get found online, look professional, and turn visitors into calls, appointments, and customers.</p>
+    <a class="button" href="mailto:mandybundy050@gmail.com">Get a Free Website Quote</a>
+    <a class="button secondary" href="tel:6066195254">Call 606-619-5254</a>
+  </header>
+
+  <section>
+    <h2 class="section-title">Is Your Business Missing Customers Online?</h2>
+    <p class="section-subtitle">
+      Many customers search Google before they call, visit, or buy. A clean, mobile-friendly website helps your business build trust and makes it easy for people to contact you.
+    </p>
+    <div class="grid">
+      <div class="card">
+        <h3>Look Professional</h3>
+        <p>Make a strong first impression with a modern website that matches your business and builds customer trust.</p>
+      </div>
+      <div class="card">
+        <h3>Get More Calls</h3>
+        <p>Clear call buttons, contact forms, service pages, and maps help customers reach you faster.</p>
+      </div>
+      <div class="card">
+        <h3>Show Up Locally</h3>
+        <p>Basic local SEO helps people find your business when searching nearby for your products or services.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="highlight" id="services">
+    <div class="highlight-inner">
+      <h2 class="section-title">Services</h2>
+      <p class="section-subtitle">Affordable website services made for small local businesses.</p>
+      <div class="grid">
+        <div class="card">
+          <h3>Website Design</h3>
+          <p>Custom websites for restaurants, salons, contractors, repair shops, stores, and service businesses.</p>
+        </div>
+        <div class="card">
+          <h3>Mobile-Friendly Layouts</h3>
+          <p>Your website will look good on phones, tablets, laptops, and desktop computers.</p>
+        </div>
+        <div class="card">
+          <h3>Contact Forms</h3>
+          <p>Make it easy for customers to request quotes, appointments, or more information.</p>
+        </div>
+        <div class="card">
+          <h3>Google Maps Setup</h3>
+          <p>Add your location, service area, hours, phone number, and directions.</p>
+        </div>
+        <div class="card">
+          <h3>Basic SEO</h3>
+          <p>Set up page titles, descriptions, keywords, and local business information.</p>
+        </div>
+        <div class="card">
+          <h3>Website Updates</h3>
+          <p>Ongoing support for menu changes, photos, service updates, and seasonal promotions.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <section id="portfolio">
+    <h2 class="section-title">Best Demo Website Examples</h2>
+    <p class="section-subtitle">Show these examples to local business owners so they can picture what you can build for their business.</p>
+    <div class="grid">
+      <div class="card demo-card">
+        <div class="demo-preview restaurant">
+          <span class="badge">Restaurant / Cafe</span>
+          <h3>Blue Ridge Bistro Demo</h3>
+          <p>Perfect for diners, cafes, food trucks, bakeries, and family restaurants.</p>
+        </div>
+        <div class="demo-body">
+          <ul>
+            <li>Online menu with popular items</li>
+            <li>Hours, location, and Google Maps section</li>
+            <li>Call-to-order button</li>
+            <li>Photo gallery for food and atmosphere</li>
+            <li>Customer review section</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="card demo-card">
+        <div class="demo-preview contractor">
+          <span class="badge">HVAC / Contractor</span>
+          <h3>Mountain View HVAC Demo</h3>
+          <p>Great for HVAC, plumbing, electrical, roofing, lawn care, and handyman services.</p>
+        </div>
+        <div class="demo-body">
+          <ul>
+            <li>Emergency service call button</li>
+            <li>Request-a-quote form</li>
+            <li>Services and service-area pages</li>
+            <li>Before-and-after project gallery</li>
+            <li>Trust badges and local reviews</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="card demo-card">
+        <div class="demo-preview auto">
+          <span class="badge">Auto Repair / Body Shop</span>
+          <h3>Valley Auto Repair Demo</h3>
+          <p>Ideal for garages, body shops, tow companies, tire shops, and mechanics.</p>
+        </div>
+        <div class="demo-body">
+          <ul>
+            <li>Appointment request section</li>
+            <li>Brake, oil change, diagnostics, and repair pages</li>
+            <li>Directions and business hours</li>
+            <li>Customer testimonials</li>
+            <li>Fast mobile click-to-call button</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="card demo-card">
+        <div class="demo-preview salon">
+          <span class="badge">Salon / Spa</span>
+          <h3>Southern Glow Salon Demo</h3>
+          <p>Great for salons, barbers, massage therapists, nail techs, and spas.</p>
+        </div>
+        <div class="demo-body">
+          <ul>
+            <li>Service menu with prices</li>
+            <li>Online appointment request</li>
+            <li>Photo gallery for styles and results</li>
+            <li>About the owner section</li>
+            <li>Special offers and gift-card promotion</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+<section>
+  <h2 class="section-title">Remote Business Services</h2>
+  <p class="section-subtitle">
+    I also work with businesses anywhere in the United States. Everything can be completed remotely using email, phone, and video meetings.
+  </p>
+  <div class="grid">
+    <div class="card">
+      <h3>Nationwide Website Design</h3>
+      <p>Professional websites for startups, consultants, online stores, service businesses, and entrepreneurs.</p>
+    </div>
+    <div class="card">
+      <h3>Remote Support</h3>
+      <p>Website updates, maintenance, SEO improvements, and technical support without requiring an in-person visit.</p>
+    </div>
+    <div class="card">
+      <h3>Fast Online Collaboration</h3>
+      <p>Projects are managed through email, phone, and online meetings so you can work with me from anywhere.</p>
+    </div>
+  </div>
+</section>
+
+<div class="highlight" id="pricing">
+    <div class="highlight-inner">
+      <h2 class="section-title">Simple Pricing</h2>
+      <p class="section-subtitle">Start with affordable packages and increase your prices as you build more examples.</p>
+      <div class="grid">
+        <div class="card">
+          <h3>Starter Website</h3>
+          <div class="price">$499+</div>
+          <ul>
+            <li>Up to 5 pages</li>
+            <li>Mobile-friendly design</li>
+            <li>Contact form</li>
+            <li>Basic SEO setup</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Business Website</h3>
+          <div class="price">$999+</div>
+          <ul>
+            <li>Up to 10 pages</li>
+            <li>Photo gallery</li>
+            <li>Google Maps integration</li>
+            <li>Lead capture forms</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Premium Website</h3>
+          <div class="price">$1,999+</div>
+          <ul>
+            <li>Advanced design</li>
+            <li>Booking or ordering features</li>
+            <li>More SEO pages</li>
+            <li>Ongoing strategy help</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <section>
+    <h2 class="section-title">Why Work With Me?</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Affordable for Small Businesses</h3>
+        <p>Professional websites without big agency prices.</p>
+      </div>
+      <div class="card">
+        <h3>Easy Communication</h3>
+        <p>I explain things clearly and help business owners understand what they need.</p>
+      </div>
+      <div class="card">
+        <h3>Built to Bring Leads</h3>
+        <p>The goal is not just a pretty website. The goal is more calls, quote requests, appointments, and customers.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta" id="contact">
+    <h2>Ready to Help More Customers Find Your Business?</h2>
+    <p>Contact Amanda I. Bundy for a free consultation and sample website idea for your business.</p>
+    <a class="button" href="mailto:mandybundy050@gmail.com">Email Amanda I. Bundy</a>
+    <a class="button secondary" href="tel:6066195254">Call 606-619-5254</a>
+  </section>
+
+  <section>
+    <div class="contact-box">
+      <h2>Contact Amanda I. Bundy</h2>
+      <div class="contact-row"><strong>Name:</strong> Amanda I. Bundy</div>
+      <div class="contact-row"><strong>Email:</strong> <a href="mailto:mandybundy050@gmail.com">mandybundy050@gmail.com</a></div>
+      <div class="contact-row"><strong>Phone:</strong> <a href="tel:6066195254">606-619-5254</a></div>
+      <div class="contact-row"><strong>Service Area:</strong> Local businesses across Kentucky and remote businesses nationwide</div>
+      <div class="contact-row"><strong>Offer:</strong> Free website consultation and sample homepage idea</div>
+    </div>
+  </section>
+
+  <footer>
+    © 2026 Mandy Web Design. Affordable websites for local businesses.
+  </footer>
+
+</body>
+</html>
